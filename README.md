@@ -41,5 +41,6 @@ To run the Emacs daemon on login, enable the optional user unit with
 ## Coding agents
 
 Use [`AGENTS.md`](AGENTS.md) at the repository root for project guidance. For
-Codex user guidance, put it in the active Codex configuration directory, which
-defaults to `~/.codex`.
+user guidance, link the same file from the active Codex configuration directory
+(`${CODEX_HOME:-$HOME/.codex}/AGENTS.md`) and the OpenCode configuration directory
+(`${XDG_CONFIG_HOME:-$HOME/.config}/opencode/AGENTS.md`).
