@@ -1,0 +1,7 @@
+[init]
+	defaultBranch = main
+[merge]
+	conflictStyle = diff3
+[delta]
+	navigate = true
+	line-numbers = true
