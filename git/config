@@ -1,5 +1,14 @@
 [init]
 	defaultBranch = main
+[pull]
+	rebase = false
+[diff]
+	colorMoved = default
+[push]
+	default = current
+	autoSetupRemote = true
+[rerere]
+	enabled = true
 [merge]
 	conflictStyle = diff3
 [delta]

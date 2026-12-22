@@ -1,7 +1,12 @@
 typeset _nes_zsh_dir=${${(%):-%N}:A:h}
-source "$_nes_zsh_dir/git.zsh"
-source "$_nes_zsh_dir/navigation.zsh"
-source "$_nes_zsh_dir/tools.zsh"
+for _nes_zsh_module in git navigation tools development functions; do
+  source "$_nes_zsh_dir/$_nes_zsh_module.zsh"
+done
+
+HISTFILE=${HISTFILE:-$HOME/.zsh_history}
+HISTSIZE=50000
+SAVEHIST=50000
+setopt HIST_IGNORE_ALL_DUPS HIST_FIND_NO_DUPS SHARE_HISTORY
 
 if command -v fzf >/dev/null && _nes_fzf_init=$(fzf --zsh 2>/dev/null); then
   eval "$_nes_fzf_init"
@@ -20,4 +25,4 @@ if command -v starship >/dev/null; then
   eval "$(starship init zsh)"
 fi
 
-unset _nes_zsh_dir _nes_fzf_init
+unset _nes_zsh_dir _nes_zsh_module _nes_fzf_init

@@ -12,3 +12,9 @@ fi
 if ! command -v fd >/dev/null 2>&1 && command -v fdfind >/dev/null 2>&1; then
   alias fd='fdfind'
 fi
+
+command -v duf >/dev/null 2>&1 && alias xdf='duf'
+command -v dust >/dev/null 2>&1 && alias xdu='dust'
+command -v htop >/dev/null 2>&1 && alias xtop='htop'
+command -v procs >/dev/null 2>&1 && alias xps='procs'
+command -v trash-put >/dev/null 2>&1 && alias xrm='trash-put'
