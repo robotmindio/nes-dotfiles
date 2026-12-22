@@ -7,5 +7,3 @@
 .envrc
 .project/
 .memsearch/
-
-**/.claude/settings.local.json
