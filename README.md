@@ -37,3 +37,11 @@ copy or merge `lein/profiles.clj` into `~/.lein/profiles.clj`.
 
 To run the Emacs daemon on login, enable the optional user unit with
 `systemctl --user enable --now "$nes_dotfiles/systemd/emacs.service"`.
+
+## Coding agents
+
+[`AGENTS.md`](AGENTS.md) is the shared working guide. Copy it into a repository
+or into the active Codex configuration directory, which defaults to
+`~/.codex`. For a Claude Code repository, put `CLAUDE.md` next to `AGENTS.md`
+to import the same rules. For Claude Code user guidance, use the contents of
+`AGENTS.md` in `~/.claude/CLAUDE.md`.
